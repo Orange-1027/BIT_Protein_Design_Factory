@@ -1,0 +1,72 @@
+# Python / notebook caches
+__pycache__/
+.pytest_cache/
+.pytest_tmp_verify/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Secrets
+*API Key*.txt
+*api_key*.txt
+*secret*.txt
+*token*.txt
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+credentials.json
+
+# Runtime outputs
+notebook_pipeline_run/
+results_archive/
+AlphaFold/
+saprot_outputs*/
+SaProt_critic_agent/saprot_outputs*/
+ESM3_sfgfp_generation_package/esm3_candidates*.fa
+ESM3_sfgfp_generation_package/*.rejected.fa
+wandb/
+runs/
+
+# ProteinMPNN generated outputs, keep project wrapper scripts/docs
+mpnn_outputs/*
+!mpnn_outputs/configs/
+!mpnn_outputs/configs/**
+!mpnn_outputs/seqs/
+!mpnn_outputs/seqs/**
+!mpnn_outputs/scripts/
+!mpnn_outputs/scripts/**
+mpnn_outputs/scripts/__pycache__/
+mpnn_outputs/scripts/**/*.py[cod]
+!mpnn_outputs/docs/
+!mpnn_outputs/docs/**
+
+# External/vendor models and caches
+external_resources/
+ProteinMPNN-main/
+hf_cache/
+.cache/
+*.pt
+*.npz
+*.safetensors
+*.ckpt
+*.bin
+*.pkl
+!brightness_lgb/brightness_lgb.pkl
+
+# Duplicate local copies of official data; canonical copies live in 题目材料/
+basic_tutorial/2026proteindesign_data/Exclusion_List.csv
+basic_tutorial/2026proteindesign_data/GFP_data.xlsx
+
+# Local backups
+backups/
+*.bak
+*.bak_*

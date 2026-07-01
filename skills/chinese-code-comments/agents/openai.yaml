@@ -1,0 +1,7 @@
+interface:
+  display_name: "中文注释与防御式代码"
+  short_description: "用 UTF-8 安全的中文注释、中文日志和防御性检查改进代码。"
+  default_prompt: "请按 $chinese-code-comments 规范编写或修改代码：保留原算法，补充关键中文注释、UTF-8 编码安全处理、防御性检查和必要中文运行日志。"
+
+policy:
+  allow_implicit_invocation: true
